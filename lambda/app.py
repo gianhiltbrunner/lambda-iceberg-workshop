@@ -12,9 +12,9 @@ logger.setLevel(logging.INFO)
 CATALOG_NAME = os.environ.get("CATALOG_NAME", "default")
 REST_URI = os.environ.get("REST_URI", "https://s3tables.eu-central-1.amazonaws.com/iceberg")
 SIGNING_REGION = os.environ.get("SIGNING_REGION", "eu-central-1")
-ACCOUNT_ID = os.environ.get("ACCOUNT_ID", "423623861675")
-TABLE_BUCKET = os.environ.get("TABLE_BUCKET", "tablebucket-ghi-test-glue")
-TABLE_NAME = os.environ.get("TABLE_NAME", "wiski_10_minute_mean_incremental")
+ACCOUNT_ID = os.environ.get("ACCOUNT_ID", "[ACCOUNT_ID]")
+TABLE_BUCKET = os.environ.get("TABLE_BUCKET", "[TABLE_BUCKET]")
+TABLE_NAME = os.environ.get("TABLE_NAME", "[TABLE_NAME]")
 
 
 def lambda_handler(event, context):

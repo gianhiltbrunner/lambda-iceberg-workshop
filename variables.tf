@@ -7,5 +7,5 @@ variable workshop_participant {
 variable account_id {
   description = "The AWS Account ID"
   type        = string
-  default     = "423623861675"
+  default     = "[ACCOUNT_ID]"
 }
